@@ -8,15 +8,15 @@ git clone https://github.com/MahmudulAlam/Automatic-Identification-and-Counting-
 ```
 
 ### Step 02: 
-Download the [Weights](https://mega.nz/#F!2kVUnKjS!z15tM9WLfga3l1gCNSLNGw) files. Go to the link and click on ```Download as ZIP```. After completing the download unzip and copy the Weights folder to your current working directory. 
+Download the [Weights](https://mega.nz/#F!2kVUnKjS!z15tM9WLfga3l1gCNSLNGw) files. Go to the link and click on ```Download as ZIP```. After completing the download unzip and copy the ```weights``` folder to your current working directory. 
 That's it. You do not need to download or change any other file. 
 
 ### Step 03: 
-Run ```Blood Cell Detection.py```. This is the main file which will run the prediction on ```image_001.jpg``` contained in the ```Images\``` folder. As command line argument is not implemented you may use an IDE or text editor to change any code or image file. To run the code in command line use
+Run ```blood_cell_detection.py```. This is the main file which will run the prediction on ```image_001.jpg``` contained in the ```IMAGES\``` folder. As command line argument is not implemented you may use an IDE or text editor to change any code or image file. To run the code in command line use
 ```
-python "Blood Cell Detection".py
+python blood_cell_detection.py
 ```
-Images folder contains five test images. For the full dataset, please visit [Complete Blood Cell Count Dataset](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset). 
+IMAGES folder contains five test images. For the full dataset, please visit [Complete Blood Cell Count Dataset](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset). 
 
 Output Image: 
 
@@ -25,10 +25,10 @@ Output Image:
 </p>
 
 ### Step 04: For HRI 
-Images folder contains two high-resolution images (HRI). To run the prediction on HRI run the ```Prediction_on_HRI.py``` file or 
+IMAGES folder contains two high-resolution images (HRI). To run the prediction on HRI run the ```prediction_on_HRI.py``` file or 
 ```
-python python Prediction_on_HRI.py
+python prediction_on_HRI.py
 ```
-It will save the output image in the ```Output\``` folder.
+It will save the output image in the ```OUTPUT\``` folder.
 
 #### Thanks

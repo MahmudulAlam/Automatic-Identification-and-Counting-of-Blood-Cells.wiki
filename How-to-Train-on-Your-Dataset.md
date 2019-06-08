@@ -40,4 +40,4 @@ python flow --model cfg/tiny-yolo-voc-3c.cfg --load bin/tiny-yolo-voc.weights --
 
 --epoch => Specify the number of epochs. 
 
-That's it. Your trained weight files will be saved in the ```Weights\``` folder. 
+That's it. Your trained weight files will be saved in the ```weights\``` folder. 

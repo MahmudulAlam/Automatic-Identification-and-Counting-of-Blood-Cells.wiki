@@ -2,7 +2,7 @@
 This a very short and brief step by step guideline of how to run the code in your computer. 
 
 ### Step 01: 
-Clone the repo by direct [download](https://github.com/MahmudulAlam/Automatic-Identification-and-Counting-of-Blood-Cells/archive/master.zip) and unzip the repo or clone using 
+Clone the repo by direct [download](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset) and unzip the repo or clone using 
 ```
 git clone https://github.com/MahmudulAlam/Automatic-Identification-and-Counting-of-Blood-Cells.git
 ```
@@ -12,7 +12,7 @@ Download the [Weights](https://mega.nz/#F!2kVUnKjS!z15tM9WLfga3l1gCNSLNGw) files
 That's it. You do not need to download or change any other file. 
 
 ### Step 03: 
-Run ```blood_cell_detection.py```. This is the main file which will run the prediction on ```image_001.jpg``` contained in the ```IMAGES\``` folder. As command line argument is not implemented you may use an IDE or text editor to change any code or image file. To run the code in command line use
+Run ```blood_cell_detection.py```. This is the main file which will run the prediction on ```image_001.jpg``` contained in the ```IMAGES\``` folder. As the command line argument is not implemented you may use an IDE or text editor to change any code or image file. To run the code in command line use
 ```
 python blood_cell_detection.py
 ```

@@ -1,5 +1,5 @@
-# Welcome to the Automatic-Identification-and-Counting-of-Blood-Cells wiki!
-This a very short and brief step by step guideline of how to run the code in your computer. 
+# Welcome to the Automatic Identification and Counting of Blood Cells wiki!
+This a very short and brief step by step guideline of how to run the code on your computer. 
 
 ### Step 01: 
 Clone the repo by direct [download](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset) and unzip the repo or clone using 

@@ -12,11 +12,11 @@ Download the [Weights](https://mega.nz/#F!2kVUnKjS!z15tM9WLfga3l1gCNSLNGw) files
 That's it. You do not need to download or change any other file. 
 
 ### Step 03: 
-Run ```blood_cell_detection.py```. This is the main file which will run the prediction on ```image_001.jpg``` contained in the ```IMAGES\``` folder. As the command line argument is not implemented you may use an IDE or text editor to change any code or image file. To run the code in command line use
+Run ```detect.py```. This is the main file that will run the prediction on ```image_001.jpg``` contained in the ```data\``` folder. As the command line argument is not implemented you may use an IDE or text editor to change any code or image file. To run the code in the command line use
 ```
-python blood_cell_detection.py
+python detect.py
 ```
-IMAGES folder contains five test images. For the full dataset, please visit [Complete Blood Cell Count Dataset](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset). 
+data\ folder contains five test images. For the full dataset, please visit [Complete Blood Cell Count Dataset](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset). 
 
 Output Image: 
 
@@ -25,10 +25,10 @@ Output Image:
 </p>
 
 ### Step 04: For HRI 
-IMAGES folder contains two high-resolution images (HRI). To run the prediction on HRI run the ```prediction_on_HRI.py``` file or 
+data\ folder contains two high-resolution images (HRI). To run the prediction on HRI run the ```predict_HRI.py``` file or 
 ```
-python prediction_on_HRI.py
+python predict_HRI.py
 ```
-It will save the output image in the ```OUTPUT\``` folder.
+It will save the output image in the ```output\``` folder.
 
 #### Thanks

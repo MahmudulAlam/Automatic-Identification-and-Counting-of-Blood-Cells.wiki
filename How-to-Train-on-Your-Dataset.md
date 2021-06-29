@@ -21,7 +21,7 @@ Now move to line ```120``` and change the number of classes. For this dataset, i
 ### Step 07: 
 You can train on your dataset directly using command line arguments. 
 ```
-python flow --model cfg/tiny-yolo-voc-3c.cfg --load bin/tiny-yolo-voc.weights --train --gpu .7 --annotation Dataset/Training/Annotations --dataset Dataset/Training/Images --lr 1e-3 --epoch 100
+python flow --model cfg/tiny-yolo-voc-3c.cfg --load bin/tiny-yolo-voc.weights --train --gpu .7 --annotation dataset/Training/Annotations --dataset dataset/Training/Images --lr 1e-3 --epoch 100
 ```
 
 --model => configuration file.
